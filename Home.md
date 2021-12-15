@@ -3,7 +3,7 @@ La programación orientada a objetos (**Object Oriented Programming OOP**) es un
 
 Nosotros vamos a trabajar con el lenguaje de programación **PHP** (_Hypertext Preprocessor_) es un lenguaje de código abierto muy popular especialmente adecuado para el desarrollo web y que puede ser incrustado en HTML.
 
-
+_**NOTA:** PHP es sensible a las mayúsculas_
 
 Veamos un ejemplo:
 
