@@ -4,7 +4,7 @@ La programación orientada a objetos (**Object Oriented Programming OOP**) es un
 
 |**Índice de contenido**|
 | --- | 
-| 1. Clases y objetos | 
+|[1. Clases y Objetos](https://github.com/olga3emes/PHP-Web/wiki/1.-Clases-y-objetos) | 
 | 2. Interacciones entre objetos |
 | 3. Public, protected y private |
 | 4. Paamayim Nekudotayim |
