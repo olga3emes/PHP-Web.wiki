@@ -27,18 +27,3 @@ Lo que distingue a PHP de algo del lado del cliente como Javascript es que el c�
 Lo mejor de utilizar PHP es su extrema simplicidad para el principiante, pero a su vez ofrece muchas características avanzadas para los programadores profesionales. No sienta miedo de leer la larga lista de características de PHP. En unas pocas horas podrá empezar a escribir sus primeros scripts.
 
 Aunque el desarrollo de PHP está centrado en la programación de scripts del lado del servidor, se puede utilizar para muchas otras cosas.
-
-El contenido que vamos a trabajar viene especificado a continuación:
-
-|**Índice de contenido**|
-| --- | 
-|[1. Clases y Objetos](https://github.com/olga3emes/PHP-Web/wiki/1.-Clases-y-objetos) | 
-| 2. Interacciones entre objetos |
-| 3. Public, protected y private |
-| 4. Paamayim Nekudotayim |
-| 5. Constantes | 
-| 6. Propiedades y métodos estáticos |
-| 7. Traits |
-| 8. Type hinting |
-| 9. Métodos mágicos |
-
