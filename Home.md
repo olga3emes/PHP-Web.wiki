@@ -1,3 +1,4 @@
+## Programación orientada a objetos
 La programación orientada a objetos (**Object Oriented Programming OOP**) es un **modelo de lenguaje de programación** organizado por **objetos** constituidos por **datos y funciones**, entre los cuales se pueden crear relaciones como herencia, cohesión, abstracción, polimorfismo o encapsulamiento. Esto permite que haya una gran flexibilidad y se puedan crear **objetos** que pueden heredarse y transmitirse sin necesidad de ser modificados continuamente.
 
 Nosotros vamos a trabajar con el lenguaje de programación **PHP** (_Hypertext Preprocessor_) es un lenguaje de código abierto muy popular especialmente adecuado para el desarrollo web y que puede ser incrustado en HTML.
