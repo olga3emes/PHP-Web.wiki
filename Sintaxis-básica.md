@@ -90,13 +90,13 @@ Ejemplos:
 > > “dobles”: admite más caracteres de escape, como \n, \r, \t, \\, \$, \”. Los nombres de variables SÍ se expanden
 ```
 $a = 9;
-print ‘a vale $a\n’;
+print 'a vale $a\n';
 // muestra a vale $a\n
-print “a vale $a\n”;
+print "a vale $a\n";
 // muestra a vale 9 y avanza una línea
-print “<IMG SRC=‘logo.gif’>”;
+print "<IMG SRC='logo.gif'>";
 // muestra <IMG SRC=‘logo.gif’>
-print “<IMG SRC=\”logo.gif\”>”;
+ "<IMG SRC=\"logo.gif\">";
 // muestra <IMG SRC=“logo.gif”>
 ```
 > > Acceso a un carácter de la cadena:
