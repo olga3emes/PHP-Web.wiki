@@ -1,1 +1,15 @@
-Welcome to the PHP-Web wiki!
+La programación orientada a objetos (**Object Oriented Programming OOP**) es un **modelo de lenguaje de programación** organizado por **objetos** constituidos por **datos y funciones**, entre los cuales se pueden crear relaciones como herencia, cohesión, abstracción, polimorfismo o encapsulamiento. Esto permite que haya una gran flexibilidad y se puedan crear **objetos** que pueden heredarse y transmitirse sin necesidad de ser modificados continuamente.
+
+
+**Indice de contenido**
+| |
+| --- | 
+| 1. Clases y Objetos | 
+| 2. Interacciones entre objetos |
+| 3. Public, protected y private |
+| 4. Paamayim Nekudotayim |
+| 5. Constantes | 
+| 6. Propiedades y métodos estáticos |
+| 7. Traits |
+| 8. Type hinting |
+| 9. Métodos mágicos |
