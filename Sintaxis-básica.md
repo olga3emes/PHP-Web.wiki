@@ -73,3 +73,33 @@ is_numeric(), is_object(), is_resource(), is_scalar(), is_string()
 
 * La función var_dump() muestra el tipo y el valor de una variable.
 Es especialmente interesante con los arrays
+
+Ejemplos:
+
+* Tipo integer (números enteros):
+>  27, -5, 0
+* Tipo double (números reales)
+> 1.234, -5.33
+* Tipo boolean (lógico)
+> Valores: true, false (insensibles a las mayúsculas)
+>  El 0 y la cadena vacía tienen valor false
+* Tipo string:
+> Las cadenas se encierran entre comillas simples o dobles:
+> > ‘simples’: admite los caracteres de escape \’ (comilla simple) y \\ (barra). Las variables NO se expanden
+ 
+> > “dobles”: admite más caracteres de escape, como \n, \r, \t, \\, \$, \”. Los nombres de variables SÍ se expanden
+```
+$a = 9;
+print ‘a vale $a\n’;
+// muestra a vale $a\n
+print “a vale $a\n”;
+// muestra a vale 9 y avanza una línea
+print “<IMG SRC=‘logo.gif’>”;
+// muestra <IMG SRC=‘logo.gif’>
+print “<IMG SRC=\”logo.gif\”>”;
+// muestra <IMG SRC=“logo.gif”>
+```
+> > Acceso a un carácter de la cadena:
+```
+$inicial = $nombre{0};
+```
