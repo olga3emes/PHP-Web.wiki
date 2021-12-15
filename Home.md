@@ -19,6 +19,7 @@ Veamos un ejemplo:
 </html> 
 ```
 
+El contenido que vamos a trabajar viene especificado a continuación:
 
 |**Índice de contenido**|
 | --- | 
