@@ -173,4 +173,21 @@ define (“CONSTANTE”, “hola”);
 print CONSTANTE;
 ```
 No llevan $ delante
+
 Sólo se pueden definir constantes de los tipos escalares (boolean, integer, double, string)
+
+# 6. Expresiones y operadores
+* Operadores aritméticos: +, -, *, /, %, ++, --
+* Operador de asignación: =
+* Operadores combinados: .=, +=, -=, etc.
+```
+$a = 3; $a += 5; //a vale 8
+$b = “hola ”; $b .= “mundo”; // b vale “hola mundo”
+// Equivale a $b = $b . “mundo”;
+```
+* Operadores de comparación: ==, !=, <, >, <=, >=, ===
+* Operador de control de error: @. Antepuesto a una expresión, evita cualquier mensaje de error que pueda ser generado por la expresión
+* Operadores lógicos: and (**&&**), or (**||**), not **!**, xor **and/&& y or/||** tienen diferentes prioridades
+* Operadores de cadena: concatenación: . (punto) y  asignación con concatenación: .=
+
+
