@@ -84,10 +84,12 @@ Ejemplos:
 > Valores: true, false (insensibles a las mayúsculas)
 >  El 0 y la cadena vacía tienen valor false
 * Tipo string:
-> Las cadenas se encierran entre comillas simples o dobles:
-> > ‘simples’: admite los caracteres de escape \’ (comilla simple) y \\ (barra). Las variables NO se expanden
- 
-> > “dobles”: admite más caracteres de escape, como \n, \r, \t, \\, \$, \”. Los nombres de variables SÍ se expanden
+
+ Las cadenas se encierran entre comillas simples o dobles:
+
+> - ‘simples’: admite los caracteres de escape \’ (comilla simple) y \\ (barra). Las variables NO se expanden
+
+> - “dobles”: admite más caracteres de escape, como \n, \r, \t, \\, \$, \”. Los nombres de variables SÍ se expanden
 ```
 $a = 9;
 print 'a vale $a\n';
@@ -99,7 +101,27 @@ print "<IMG SRC='logo.gif'>";
  "<IMG SRC=\"logo.gif\">";
 // muestra <IMG SRC=“logo.gif”>
 ```
-> > Acceso a un carácter de la cadena:
+-  Acceso a un carácter de la cadena:
 ```
 $inicial = $nombre{0};
+```
+# 4. Variables
+Las variables siempre van precedidas de un $
+
+El nombre es sensible a las mayúsculas
+
+Comienzan por letra o subrayado, seguido de letras, números o subrayado
+
+*  Variables predefinidas: $GLOBALS, $_SERVER, $_GET, $_POST, $_COOKIES, $_FILES, $_ENV, $_REQUEST, $_SESSION
+
+Ámbito: globales al fichero (excepto funciones) o locales a una función
+>  Ejemplo:
+
+```
+<?php
+$valor = 5;
+print "El valor es: " . $valor . "\n";
+print "El valor es: $valor\n"; // ojo: comillas dobles
+//El resultado es: 5
+
 ```
