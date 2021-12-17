@@ -143,3 +143,34 @@ print "$a ${$a}";
 hola mundo
 hola mundo*/
 ```
+
+> Ejemplo de variables variables: página internacionalizada (1)
+
+```
+$mensaje_es="Hola";
+$mensaje_en="Hello";
+$idioma = "es";
+$mensaje = "mensaje_" . $idioma;
+print $$mensaje;
+```
+
+
+> Ejemplo de variables variables: página internacionalizada (2)
+
+```
+$mensaje_es="Hola";
+$mensaje_en="Hello";
+$idioma = "en";
+$mensaje = "mensaje_" . $idioma;
+print $$mensaje;
+
+```
+
+# 5. Constantes
+Definición de constantes:
+```
+define (“CONSTANTE”, “hola”);
+print CONSTANTE;
+```
+No llevan $ delante
+Sólo se pueden definir constantes de los tipos escalares (boolean, integer, double, string)
