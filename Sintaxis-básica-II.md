@@ -121,3 +121,16 @@ for ($i = 1; $i <= 5; $i++){
 }
 print("</UL>\n");
 ```
+# 2. Funciones
+Ejemplo:
+```
+function suma($x, $y)
+{
+    $s = $x + $y;
+    return $s;
+}
+$a = 1;
+$b = 2;
+$c = suma($a, $b);
+print $c;
+```
