@@ -88,3 +88,21 @@ switch ($extension) {
 }
 print($tipo);
 ```
+
+## 1.3. Estructura repetitiva while
+```
+while (condición)
+sentencia
+```
+![Bucle While](https://static.javatpoint.com/core/images/java-while-loop.png)
+
+Ejemplo de estructura repetitiva while:
+```
+print("<UL>\n");
+$i = 1;
+while ($i <= 5) {
+    print("<LI>Elemento $i</LI>\n");
+    $i++;
+}
+print("</UL>\n");
+```
