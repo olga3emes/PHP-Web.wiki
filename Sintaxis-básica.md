@@ -125,3 +125,21 @@ print "El valor es: $valor\n"; // ojo: comillas dobles
 //El resultado es: 5
 
 ```
+
+
+## 4.1. Variables variables
+ 
+Se pueden crear nombres de variables dinámicamente
+
+La variable variable toma su nombre del valor de otra variable previamente declarada
+
+> Ejemplo:
+```
+$a = "hola";
+$$a = "mundo";
+print "$a $hola\n";
+print "$a ${$a}";
+/*Resultado:
+hola mundo
+hola mundo*/
+```
