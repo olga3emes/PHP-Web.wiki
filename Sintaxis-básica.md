@@ -177,6 +177,7 @@ No llevan $ delante
 Sólo se pueden definir constantes de los tipos escalares (boolean, integer, double, string)
 
 # 6. Expresiones y operadores
+
 * Operadores aritméticos: +, -, *, /, %, ++, --
 * Operador de asignación: =
 * Operadores combinados: .=, +=, -=, etc.
@@ -189,5 +190,26 @@ $b = “hola ”; $b .= “mundo”; // b vale “hola mundo”
 * Operador de control de error: @. Antepuesto a una expresión, evita cualquier mensaje de error que pueda ser generado por la expresión
 * Operadores lógicos: and (**&&**), or (**||**), not **!**, xor **and/&& y or/||** tienen diferentes prioridades
 * Operadores de cadena: concatenación: . (punto) y  asignación con concatenación: .=
+
+* Precedencia de operadores (de mayor a menor):
+```
+++     --
+
+*   /   %
+
++    -
+
+<   <=    >     >=
+
+==     !=
+
+&&
+
+||
+
+and
+
+or
+```
 
 
