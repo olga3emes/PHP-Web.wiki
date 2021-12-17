@@ -10,7 +10,7 @@ Estructuras repetitivas:
 * foreach
 
 
-## 1.1 Estructura selectiva if-else
+## 1.1. Estructura selectiva if-else
 ```
 if (condición){
 sentencia
@@ -38,3 +38,17 @@ sentencia n+1
 }
 ```
 _**Nota: else if puede escribirse elseif también.**_
+
+
+```
+$sexo = 'F';
+$nombre = 'Valentina';
+if ($sexo == 'F') {
+    $saludo = "Bienvenida, ";
+} else {
+    $saludo = "Bienvenido, ";
+}
+$saludo = $saludo . $nombre;
+print($saludo);
+
+```
