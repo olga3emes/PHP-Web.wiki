@@ -106,3 +106,9 @@ while ($i <= 5) {
 }
 print("</UL>\n");
 ```
+## 1.4. Estructura repetitiva for
+```
+for (inicialización; condición; incremento)
+    sentencia
+```
+![Bucle For](https://lh3.googleusercontent.com/proxy/gwtdKm1BjVhR6d6Pn6NNfcC8kLnKHGAc1qp0qpJip6yZtbtjwNMDGOZhFfB00N_tiScdx4iYcT_KLftGxYHeezKkvwq_vnTBZBn6q0cb7KY)
