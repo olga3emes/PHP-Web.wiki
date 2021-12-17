@@ -52,3 +52,39 @@ $saludo = $saludo . $nombre;
 print($saludo);
 
 ```
+## 1.2. Estructura selectiva switch
+```
+switch (expresión)
+{
+    case valor_1:
+        sentencia 1;
+        break;
+    case valor_2:
+        sentencia 2;
+        break;
+    …
+    case valor_n:
+        sentencia n;
+        break;
+    default
+        sentencia n+1;
+}
+```
+Ejemplo de estructura selectiva switch:
+```
+switch ($extension) {
+    case ("PDF"):
+        $tipo = "Documento Adobe PDF";
+        break;
+    case ("TXT"):
+        $tipo = "Documento de texto";
+        break;
+    case ("HTML"):
+    case ("HTM"):
+        $tipo = "Documento HTML";
+        break;
+    default:
+        $tipo = "Archivo " . $extension;
+}
+print($tipo);
+```
