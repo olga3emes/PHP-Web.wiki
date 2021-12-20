@@ -191,7 +191,7 @@ $medidas[0]
 ```
 _**IMPORTANTE: El primer elemento es el 0**_
 
-### La estructura de control foreach permite iterar sobre arrays
+#### La estructura de control foreach permite iterar sobre arrays
 
 Sintaxis:
 ```
@@ -207,7 +207,7 @@ Ejemplos:
 ```
 foreach ($color as $valor) {
 
-    print "Valor: $valor<BR>\n";
+    print "Valor: $valor<\br>\n";
 }
 foreach ($color as $clave => $valor) {
 
