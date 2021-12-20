@@ -169,3 +169,56 @@ muestranombre(“Fernández”, "Prof.");
 Estimado Sr. Fernández:
 Estimado Prof. Fernández:*/
 ```
+
+# 3. Arrays
+
+Sintaxis:
+```
+array ([clave =>] valor, ...)
+```
+* La **clave** es una cadena o un entero no negativo. 
+* El **valor** puede ser de cualquier tipo válido en PHP, incluyendo otro array
+
+Ejemplos:
+```
+$color = array ('rojo'=>101, 'verde'=>51, 'azul'=>255);
+$medidas = array (10, 25, 15);
+```
+Acceso:
+```
+$color['rojo'] // No olvidar las comillas
+$medidas[0]
+```
+_**IMPORTANTE: El primer elemento es el 0**_
+
+### La estructura de control foreach permite iterar sobre arrays
+
+Sintaxis:
+```
+foreach (expresión_array as $valor){
+   sentencia
+}
+foreach (expresión_array as $clave => $valor){
+    sentencia
+}
+```
+
+Ejemplos:
+```
+foreach ($color as $valor) {
+
+    print "Valor: $valor<BR>\n";
+}
+foreach ($color as $clave => $valor) {
+
+    print "Clave: $clave; Valor: $valor<BR>\n";
+}
+
+/*Salida:
+Valor: 101
+Valor: 51
+Valor: 255
+Clave: rojo; Valor: 101
+Clave: verde; Valor: 51
+Clave: azul; Valor: 255*/
+```
