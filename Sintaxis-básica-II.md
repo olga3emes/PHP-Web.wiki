@@ -178,6 +178,7 @@ array ([clave =>] valor, ...)
 ```
 * La **clave** es una cadena o un entero no negativo. 
 * El **valor** puede ser de cualquier tipo válido en PHP, incluyendo otro array
+* IMPORTANTE: El primer elemento es el 0
 
 Ejemplos:
 ```
@@ -189,9 +190,11 @@ Acceso:
 $color['rojo'] // No olvidar las comillas
 $medidas[0]
 ```
-_**IMPORTANTE: El primer elemento es el 0**_
 
-#### La estructura de control foreach permite iterar sobre arrays
+
+**La estructura de control foreach permite iterar sobre arrays**
+***
+
 
 Sintaxis:
 ```
