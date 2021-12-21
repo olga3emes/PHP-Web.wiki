@@ -45,7 +45,7 @@ echo $funcionreal;
 echo gettype($funcionreal);
 ```
 
-## 1.3. Conversión a boolean :
+## 1.3. Conversión a booleano
 
 Podríamos forzar mediante casting usando (boolean):
 ```
@@ -60,7 +60,7 @@ echo $funcionbool;
 echo gettype($funcionbool);
 ```
 
-## 1.4. Conversón a array:
+## 1.4. Conversión a array
 
 Mediante la función **explode()** especificamos un símbolo para cortar un string en trozos, tras ello, especificamos la cadena y el número de trozos máximos que queremos.
 ```
