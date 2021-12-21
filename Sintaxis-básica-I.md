@@ -211,5 +211,158 @@ and
 
 or
 ```
+## 6.1. Ejemplo uso de Operadores Aritméticos:
+```
+$a=2;
+$b=6;
 
+//Suma o adición
+$suma=$a+$b;
+echo $suma;
+echo "<br>";
 
+//Resta o sustracción
+$resta=$a-$b;
+echo $resta;
+echo "<br>";
+
+//Multiplicación o producto
+$multiplica=$a*$b;
+echo $multiplica;
+echo "<br>";
+
+//División o cociente
+$divide=$b/$a;
+echo $divide;
+echo "<br>";
+
+//Módulo o resto
+$modulo=$b%$a;
+echo $modulo;
+echo "<br>";
+
+//Potencia
+$potencia=$a**$b;
+echo $potencia;
+echo "<br>";
+```
+
+## 6.2. Ejemplo de uso de Operadores de Comparación:
+```
+//==Igualdad
+
+$num1=12;
+$num2="12";
+
+echo "hola soy el operador == <br>";
+var_dump($num1==$num2);
+echo "<br>";
+
+//=== Identidad
+echo "hola soy el operador === <br>";
+var_dump($num1===$num2);
+echo "<br>";
+
+// != o <> Diferencia
+
+echo "hola soy el operador != <br>";
+var_dump($num1!=$num2);
+echo "<br>";
+
+echo "hola soy el operador <> <br>";
+var_dump($num1<>$num2);
+echo "<br>";
+
+//!== Operador NO idéntico
+
+echo "hola soy el operador !== <br>";
+var_dump($num1!==$num2);
+echo "<br>";
+
+// > Operador mayor que
+
+$a=12;
+$b=13;
+
+echo "hola soy el operador > <br>";
+var_dump($a > $b);
+echo "<br>";
+```
+## 6.3. Ejemplo de uso de Operadores de Asignación:
+```
+//operador de asignación es =
+$a=5;
+$b=15;
+
+//Operadores combinados
+
+//Suma-igualdad
+$afirmacion=3;
+$resta=-4;
+
+$afirmacion+=$resta;
+echo $afirmacion . " ";
+echo $resta;
+echo "<br>";
+
+//Resta-igualdad
+$negacion=3;
+$negacion-=$resta;
+echo $negacion . " ";
+echo $resta;
+echo "<br>";
+
+// +=, -=, *=, %=, /=, **=
+//.= 
+
+//Incremento ++ incrementa la variable en 1 unidad;
+echo "Post-incremento: <br>";
+echo $a;
+echo "<br>";
+echo $a++;
+echo "<br>";
+echo $a;
+echo "<br>";
+
+echo "Pre-incremento: <br>";
+echo $a;
+echo "<br>";
+echo ++$a;
+echo "<br>";
+echo $a;
+echo "<br>";
+
+//Decremento  -- decrementa la variable en 1 unidad;
+echo "Post-decremento: <br>";
+echo $a--;
+echo "<br>";
+
+echo "Pre-decremento: <br>";
+echo --$a;
+echo "<br>";
+```
+## 6.4. Ejemplo de uso de Operadores de Interpolación y Concatenación:
+```
+//Concatenar es unir cadenas
+//Comillas dobles
+$palabra="Código ";
+
+$union=$palabra . "php";
+
+echo $union . "<br>";
+
+//Concatenar rápido
+
+$palabra.="php2";
+
+//Interpolación: más rápida en rendimiento que la concatenación -----
+echo "Bienvenido a la clase de $palabra bye bye";
+
+//Mejor con llaves:
+echo "Bienvenido a la clase de {$palabra} bye bye";
+
+//Comillas simples --- NO PODEMOS HACER INTERPOLACIÓN
+
+echo '$palabra hola';
+echo $palabra . 'hola';
+```
