@@ -237,9 +237,6 @@ Clave: rojo; Valor: 101
 Clave: verde; Valor: 51
 Clave: azul; Valor: 255*/
 
-
-
-```
 //Foreach
 $array=array(1,2,3,4,5);
 
