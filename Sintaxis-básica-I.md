@@ -366,3 +366,32 @@ echo "Bienvenido a la clase de {$palabra} bye bye";
 echo '$palabra hola';
 echo $palabra . 'hola';
 ```
+## 6.5. Ejemplo de uso Operadores Lógicos:
+
+```
+//Operador && and
+echo "operador AND <br>";
+$bool=(5==5)&&(15==15);// MAYOR PRIORIDAD
+//$bool=(5==5)and(15==15);
+var_dump($bool);
+echo "<br>";
+
+//Operador || or
+echo "operador AND <br>";
+$bool=(15==5)||(15==15);// MAYOR PRIORIDAD
+//$bool=(5==5)or(15==15);
+var_dump($bool);
+echo "<br>";
+
+//Operador XOR
+echo "operador XOR <br>";
+$bool=(15==5)xor(15==15);
+var_dump($bool);
+echo "<br>";
+
+//Operador NOT
+echo "operador NOT <br>";
+$bool=!(15==15);
+var_dump($bool);
+echo "<br>";
+```
