@@ -5,13 +5,13 @@
 **print:** muestra una cadena
  ``` 
 echo cadena1 [, cadena2…];
-echo “Hola mundo”;
-echo “Hola “, “mundo”;
+echo "Hola mundo";
+echo "Hola ", "mundo";
 ```
 ```
 print cadena;
-print “Hola mundo”;
-print “Hola “ . “mundo”;
+print "Hola mundo";
+print "Hola " . "mundo";
 ```
 
 # 2. Inclusión de ficheros externos:
