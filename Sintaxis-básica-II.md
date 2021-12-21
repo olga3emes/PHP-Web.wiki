@@ -133,32 +133,6 @@ for ($i = 1; $i <= 5; $i++){
 print("</UL>\n");
 ```
 
-## 1.5.  Estructura repetitiva foreach
-Foreach se comporta exactamente igual que el bucle for, pero su sintaxis es diferente, lo que hace a esta estructura muy cómoda en la práctica, sobre todo si tenemos que trabajar con arrays:
-```
-foreach($variable as $elemento):
-   sentencia
-endforeach;
-```
-
-```
-//Foreach
-$array=array(1,2,3,4,5);
-
-foreach($array as $valor){
-    echo $valor . "<br>";
-}
-
-foreach(array(1,2,3,4,5) as $valor):
-   $valor*=2;
-   echo $valor. "<br>";
-endforeach;
-
-foreach(array(1,2,3,4,5) as $clave => $valor2):
-    echo "{$clave} ..... $valor2 <br> ";
- endforeach;
-```
-
 # 2. Funciones
 Ejemplo:
 ```
@@ -262,4 +236,24 @@ Valor: 255
 Clave: rojo; Valor: 101
 Clave: verde; Valor: 51
 Clave: azul; Valor: 255*/
+
+
+
+```
+//Foreach
+$array=array(1,2,3,4,5);
+
+foreach($array as $valor){
+    echo $valor . "<br>";
+}
+
+foreach(array(1,2,3,4,5) as $valor):
+   $valor*=2;
+   echo $valor. "<br>";
+endforeach;
+
+foreach(array(1,2,3,4,5) as $clave => $valor2):
+    echo "{$clave} ..... $valor2 <br> ";
+ endforeach;
+
 ```
