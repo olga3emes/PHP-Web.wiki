@@ -111,8 +111,19 @@ print("</UL>\n");
 for (inicialización; condición; incremento)
     sentencia
 ```
-![Bucle For](https://lh3.googleusercontent.com/proxy/gwtdKm1BjVhR6d6Pn6NNfcC8kLnKHGAc1qp0qpJip6yZtbtjwNMDGOZhFfB00N_tiScdx4iYcT_KLftGxYHeezKkvwq_vnTBZBn6q0cb7KY)
 
+![Bucle For](https://www.elvisualista.com/wp-content/uploads/2016/05/g-9.1-bucle-for.png)
+
+Ejemplo de uso:
+```
+for($i=1;$i<=10;$i++){
+    echo " variable de control: ". $i . "<br>";
+}
+
+for($i=1;$i<=10;$i++):
+    echo " variable de control: ". $i . "<br>";
+endfor;
+```
 Ejemplo de estructura repetitiva for:
 ```
 print("<UL>\n");
@@ -121,6 +132,33 @@ for ($i = 1; $i <= 5; $i++){
 }
 print("</UL>\n");
 ```
+
+## 1.5.  Estructura repetitiva foreach
+Foreach se comporta exactamente igual que el bucle for, pero su sintaxis es diferente, lo que hace a esta estructura muy cómoda en la práctica, sobre todo si tenemos que trabajar con arrays:
+```
+foreach($variable as $elemento):
+   sentencia
+endforeach;
+```
+
+```
+//Foreach
+$array=array(1,2,3,4,5);
+
+foreach($array as $valor){
+    echo $valor . "<br>";
+}
+
+foreach(array(1,2,3,4,5) as $valor):
+   $valor*=2;
+   echo $valor. "<br>";
+endforeach;
+
+foreach(array(1,2,3,4,5) as $clave => $valor2):
+    echo "{$clave} ..... $valor2 <br> ";
+ endforeach;
+```
+
 # 2. Funciones
 Ejemplo:
 ```
